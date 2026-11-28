@@ -9,7 +9,7 @@
 Building scalable web platforms, mobile apps, APIs, and AI-powered products.
 
 <p>
-  <a href="https://www.linkedin.com/in/kevin-lean-466330278/">
+  <a href="https://www.linkedin.com/in/kevin-kinyanjui-ivar/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Ivar-7">
